@@ -9,7 +9,6 @@ document.addEventListener("DOMContentLoaded", () => {
         const titles = [
             "Aspiring Software Developer",
             "Computer Science Student",
-            "Cybersecurity Enthusiast",
             "Problem Solver"
         ];
 
@@ -102,18 +101,14 @@ document.addEventListener("DOMContentLoaded", () => {
                 github: "https://github.com/MuhluriMd/Portfolio"
             },
             {
-                title: "MUWACE Online Shop",
+                title: "MUWACE Online Shop(INCOMPLETE!!!!!!)",
                 desc: "An online fashion store project featuring multiple product categories. Currently under development.",
                 github: "https://github.com/MuhluriMd/Muwace-Web-Application"
             }
         ],
 
         group: [
-            {
-                title: "VigilantAid",
-                desc: "A mobile application project designed to support visually impaired people with greater independence. Technologies include Android Studio and PostgreSQL.",
-                github: "https://github.com/K-Moeti/VigilantAid"
-            },
+           
             {
                 title: "Library Management System",
                 desc: "A library management application for managing books and members, using Java, MySQL, and JavaFX.",
@@ -140,7 +135,28 @@ document.addEventListener("DOMContentLoaded", () => {
                 desc: "A Python project that counts words in text and identifies repeated words.",
                 github: "https://github.com/MuhluriMd/CountWords/blob/main/WordCount.py"
             }
-        ]
+        ], 
+       individual: [
+    {
+        title: "WatchTower(In Progress)",
+        desc: "A security monitoring application that tracks login activities, detects suspicious authentication attempts, and monitors security events. Built with Python, FastAPI, and PostgreSQL.",
+        live: "",
+        github: "https://github.com/MuhluriMd/WatchTower"
+      },
+     {
+        title: "RideWise(In Progress)",
+        desc: "A project designed to compare prices across different e-hailing and delivery services, helping users identify affordable options and make cost-effective decisions. Currently under development.",
+        live: "",
+        github: ""
+    },
+    {
+        title: "Loan Management System(In Progress)",
+        desc: "A loan management application designed to help individuals manage lending activities, record borrower information, track loan repayments, monitor outstanding balances, and manage loan records. Currently under development.",
+        live: "",
+        github: ""
+    }
+    ]   
+
     };
 
     // =========================
